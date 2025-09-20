@@ -2,7 +2,7 @@
 
 Modern ve responsive bir otel tanıtım websitesi. HTML5 ve CSS3 kullanılarak geliştirilmiş frontend projesi.
 
-![Deluxe Hotel](img/bg-1.jpeg)
+![Deluxe Hotel](img/site-ana-ekran.png)
 
 ## Özellikler
 
