@@ -91,8 +91,3 @@ Projeyi geliştirmek için:
 
 Bu proje MIT lisansı altında lisanslanmıştır.
 
-## İletişim
-
-[Adınız] - [E-posta adresiniz]
-
-Proje Linki: [https://github.com/kullaniciadi/hotel-site](https://github.com/kullaniciadi/hotel-site)
